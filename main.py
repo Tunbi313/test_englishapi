@@ -178,7 +178,7 @@ D. {options['D']}
     }
 
     payload = {
-        "model": "openai/gpt-3.5-turbo",
+        "model": "arcee-ai/trinity-large-preview:free",
         "messages": [{"role": "user", "content": prompt}],
         "max_tokens": 400,
         "temperature": 0.2
